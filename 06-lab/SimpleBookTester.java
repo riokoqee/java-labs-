@@ -1,11 +1,11 @@
 public class SimpleBookTester{
     public static void main(String[] args) {
         SimpleBook book1 = new SimpleBook(
-            "One Piece", "Eiichiro Oda", 1997
+            "Eiichiro Oda", "One Piece", 1997
         );
 
         SimpleBook book2 = new SimpleBook(
-            "Bleach", "Tite Kubo", 2001
+            "Tite Kubo", "Bleach", 2001
         );
 
         System.out.println("--- Initial state ---");
