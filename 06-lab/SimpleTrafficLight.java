@@ -1,28 +1,26 @@
-import java.util.Scanner;
-
 public class SimpleTrafficLight{
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+    private String state;
 
-            String redState = "red";
-            String yellowState = "yellow";
-            String greenState = "green";
-            String state = "";
+    public SimpleTrafficLight() {
+        state = "red";
+    }
 
-        public SimpleTrafficLight() {
-            state = redState;
+    public String getState(){
+        return state;
+    }
+
+    public void next(){
+        if ("green".equals(state)) {
+            state = "yellow";
+        } else if ("yellow".equals(state)) {
+            state = "red";
+        } else if ("red".equals(state)) {
+            state = "green";
         }
+    }
 
-        public class getState {
-            System.out.println("SimpleTrafficLight: " + state);
-        }
-
-        public void next() {
-
-        }
-
-        public class toString {
-
-        }
+    @Override
+    public String toString(){
+        return "SimpleTrafficLight: " + state;
     }
 }
